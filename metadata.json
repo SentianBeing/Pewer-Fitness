@@ -1,0 +1,6 @@
+{
+  "name": "Pewer",
+  "description": "A minimal progress tracker for strength workouts, splits, and calendar overload logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
